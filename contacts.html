@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacts | 14th Public School</title>
+<meta name="claude:search" content="Website of 14th Public School in Margilan, Uzbekistan, a school for grades 1 to 11. Visitors read about the school, its leadership, student achievements, Grade 1 admissions, after-school clubs and news, in Uzbek or English. A navy and teal school site with a sticky menu, colour banners and card layouts.">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="page-title">
+  <div class="container">
+    <h1>Contacts</h1>
+    <div class="crumbs"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>Contacts</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="info-card reveal">
+      <h3>Get in touch</h3>
+      <div class="info-row"><i class="fa-solid fa-location-dot"></i><div><b>Address</b><span data-site="address"></span></div></div>
+      <div class="info-row"><i class="fa-solid fa-phone"></i><div><b>Phone (School Counselor)</b><a href="tel:+998998905636" data-site="phone"></a></div></div>
+      <div class="info-row"><i class="fa-solid fa-envelope"></i><div><b>Email</b><span data-site="email"></span></div></div>
+      <div class="info-row"><i class="fa-regular fa-clock"></i><div><b>Working hours</b>Mon–Sat 8:00–17:00<br>Sunday: closed</div></div>
+    </div>
+
+    <form class="form reveal" data-validate>
+      <h3>Send us a message</h3>
+      <div class="form-ok"><i class="fa-solid fa-circle-check"></i>&nbsp; Thank you! Your message has been sent. We will reply soon.</div>
+      <div class="form-row">
+        <div class="field"><label for="name">Your name *</label><input id="name" required><div class="err">Please enter your name</div></div>
+        <div class="field"><label for="phone">Phone *</label><input id="phone" type="tel" placeholder="+998" required><div class="err">Please enter your phone number</div></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="email">Email</label><input id="email" type="email"></div>
+        <div class="field"><label for="topic">Topic</label>
+          <select id="topic">
+            <option>General question</option>
+            <option>Grade 1 enrolment</option>
+            <option>Transfer to our school</option>
+            <option>Clubs</option>
+            <option>Talk to the counselor</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="field"><label for="msg">Message *</label><textarea id="msg" required></textarea><div class="err">Please write your message</div></div>
+      <button class="btn" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+    </form>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">Frequently asked questions</h2>
+    <div class="accordion">
+      <div class="acc-item"><button class="acc-q">How do I enrol my child in grade 1?<i class="fa-solid fa-plus"></i></button><div class="acc-a"><p>Children who are 7 years old can be enrolled. Apply online via my.maktab.uz or my.gov.uz: the main period is June 20 – July 31, with an additional period August 1–31. You'll need the parent's passport details, the child's birth certificate and a contact phone number. <a href="index.html#admissions" style="color:var(--teal);font-weight:600">More details</a></p></div></div>
+      <div class="acc-item"><button class="acc-q">Can my child transfer from another school?<i class="fa-solid fa-plus"></i></button><div class="acc-a"><p>Yes, if there are free places in the class. Contact the reception with your child's grade and current school, and bring the personal file and grade book.</p></div></div>
+      <div class="acc-item"><button class="acc-q">How can my child join a club?<i class="fa-solid fa-plus"></i></button><div class="acc-a"><p>See the Clubs page for days and grades, then talk to the club teacher or your class teacher. All school clubs are free.</p></div></div>
+      <div class="acc-item"><button class="acc-q">How can I meet the school counselor?<i class="fa-solid fa-plus"></i></button><div class="acc-a"><p>Call the counselor directly or send a message using the form above with the topic "Talk to the counselor". All conversations are confidential.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=Margilan%2C%20Tillopaz%2050A" target="_blank" rel="noopener">
+      <i class="fa-solid fa-map-location-dot"></i>
+      <div><b>Find us on the map</b><span data-site="address"></span></div>
+      <span class="btn">Open Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/site.js"></script>
+<script src="js/uz.js"></script>
+</body>
+</html>

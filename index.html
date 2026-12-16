@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>14th Public School</title>
+<meta name="claude:search" content="Website of 14th Public School in Margilan, Uzbekistan, a school for grades 1 to 11. Visitors read about the school, its leadership, student achievements, Grade 1 admissions, after-school clubs and news, in Uzbek or English. A navy and teal school site with a sticky menu, colour banners and card layouts.">
+<meta name="description" content="Secondary school for grades 1–11: clubs, student achievements and Grade 1 admissions.">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<!-- Hero slider: replace the 3 photos with your own (e.g. images/hero1.jpg) -->
+<section class="hero">
+  <div class="slide s1 active"></div>
+  <div class="slide s2"></div>
+  <div class="slide s3"></div>
+  <div class="hero-content">
+    <div class="container">
+      <h1>Learning, growing and winning together</h1>
+      <p>A secondary school for grades 1 to 11, where strong teaching, sport and friendship help every child find their path.</p>
+      <a href="about.html" class="btn">Discover our school <i class="fa-solid fa-arrow-right"></i></a>
+      &nbsp;
+      <a href="contacts.html" class="btn outline" style="color:#fff;border-color:#fff">Contact us</a>
+    </div>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<!-- About + latest news -->
+<section class="section">
+  <div class="container about-grid">
+    <div class="prose reveal">
+      <div class="eyebrow">Welcome</div>
+      <h2>About our school</h2>
+      <p>Founded in 1983, our school has a new football pitch (2023) and a modern lab with laptops and Wi-Fi (2024).</p>
+      <p>Our school welcomes children from their very first day in grade 1 all the way to graduation in grade 11. We follow the national curriculum of Uzbekistan and add strong English, IT, sport and creative programmes.</p>
+      <p>We believe every child is talented. Small steps in primary school grow into real achievements: olympiad medals, language certificates, science projects and places at top universities.</p>
+      <p>Our teachers, counselor and parents work as one team so that every student feels safe, supported and motivated.</p>
+      <p><a href="about.html" class="more">Read more about us <i class="fa-solid fa-arrow-right"></i></a></p>
+    </div>
+    <aside class="latest">
+      <h3>Latest news</h3>
+      <ul data-latest="5"></ul>
+      <a href="news.html" class="all">See all news <i class="fa-solid fa-angles-right"></i></a>
+    </aside>
+  </div>
+</section>
+
+<!-- Grade 1 admissions -->
+<section class="section alt" id="admissions">
+  <div class="container adm-grid">
+    <div class="reveal">
+      <div class="eyebrow">Grade 1 admissions</div>
+      <div class="prose"><h2>The first step in your child's education</h2></div>
+      <p style="color:var(--muted)">Information for parents and guardians.</p>
+      <div class="adm-steps">
+        <div class="adm-step"><span>01</span><div><b>Application period</b><p>June 20 – July 31 (main), August 1–31 (additional)</p></div></div>
+        <div class="adm-step"><span>02</span><div><b>Apply online</b><p>Where online admission is available, apply via my.maktab.uz or my.gov.uz</p></div></div>
+        <div class="adm-step"><span>03</span><div><b>Child's age</b><p>7 years</p></div></div>
+      </div>
+      <a href="https://my.maktab.uz" target="_blank" rel="noopener" class="btn" style="background:var(--navy)">Open admissions portal <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+    <div class="adm-box reveal">
+      <div class="eyebrow">Required documents</div>
+      <h3>Required documents and details</h3>
+      <ul>
+        <li><i class="fa-solid fa-check"></i>Parent or guardian passport details</li>
+        <li><i class="fa-solid fa-check"></i>Child's birth certificate</li>
+        <li><i class="fa-solid fa-check"></i>Contact phone number</li>
+      </ul>
+      <div class="notice"><i class="fa-regular fa-calendar"></i><span>Admissions for the 2026/27 school year have ended. Check the official portals for the next application period and online availability.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="achieve">
+  <div class="container">
+    <h2 class="section-title reveal">Our school in numbers</h2>
+    <div class="stats">
+      <div class="stat reveal"><div><span>Students</span><strong data-count="1200">0</strong></div><i class="fa-solid fa-children"></i></div>
+      <div class="stat reveal"><div><span>Teachers</span><strong data-count="85">0</strong></div><i class="fa-solid fa-chalkboard-user"></i></div>
+      <div class="stat reveal"><div><span>Clubs</span><strong data-count="24">0</strong></div><i class="fa-solid fa-palette"></i></div>
+      <div class="stat reveal"><div><span>Student certificates</span><strong data-cert-count data-count="0">0</strong></div><i class="fa-solid fa-award"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- Staff -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Meet our team</h2>
+    <div class="staff-grid" data-staff></div>
+    <div class="center"><a href="about.html#staff" class="btn outline">All staff &amp; contacts</a></div>
+  </div>
+</section>
+
+
+<!-- News carousel -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title reveal">News &amp; events</h2>
+    <div class="carousel"><div class="track" id="track"></div></div>
+    <div class="carousel-nav">
+      <div class="arrows">
+        <button id="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <button id="next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <a href="news.html" class="btn">View all news</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contacts band -->
+<section class="section contacts">
+  <div class="container">
+    <h2 class="section-title">Contacts</h2>
+    <div class="contact-cols">
+      <div>Monday–Saturday<br>8:00–17:00<br>Sunday: closed</div>
+      <div>Phone: <span data-site="phone"></span><br>(School Counselor)</div>
+      <div><span data-site="address"></span><br><span data-site="email"></span><br><a href="contacts.html" style="text-decoration:underline">Send us a message</a></div>
+    </div>
+    <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=Margilan%2C%20Tillopaz%2050A" target="_blank" rel="noopener">
+      <i class="fa-solid fa-map-location-dot"></i>
+      <div><b>Find us on the map</b><span data-site="address"></span></div>
+      <span class="btn">Open Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/site.js"></script>
+<script src="js/uz.js"></script>
+</body>
+</html>

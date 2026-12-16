@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | 14th Public School</title>
+<meta name="claude:search" content="Website of 14th Public School in Margilan, Uzbekistan, a school for grades 1 to 11. Visitors read about the school, its leadership, student achievements, Grade 1 admissions, after-school clubs and news, in Uzbek or English. A navy and teal school site with a sticky menu, colour banners and card layouts.">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="page-title">
+  <div class="container">
+    <h1>About our school</h1>
+    <div class="crumbs"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>About</div>
+  </div>
+</section>
+
+<!-- General -->
+<section class="section" id="general">
+  <div class="container about-grid">
+    <div class="prose reveal">
+      <div class="eyebrow">Who we are</div>
+      <h2>A school for grades 1 to 11</h2>
+      <p>Our school is a state general secondary school in Uzbekistan. Children join us in grade 1 and stay with us until they graduate in grade 11, so we know our students and their families for many years.</p>
+      <p>We follow the national curriculum and add extra hours of English, IT and sport, along with clubs, olympiad training and community projects.</p>
+      <h3>Our mission</h3>
+      <p>To raise educated, kind and confident young people who love learning and are ready for university, work and life.</p>
+      <h3>Why parents choose us</h3>
+      <ul class="check">
+        <li>Experienced, caring teachers and a full-time school counselor</li>
+        <li>Classes in Uzbek, Russian and English</li>
+        <li>24 free clubs in languages, sciences and the arts</li>
+        <li>Modern lab with laptops and Wi-Fi, and a new football pitch</li>
+        <li>Safe environment with CCTV, security and a medical room</li>
+      </ul>
+    </div>
+    <aside class="latest flat">
+      <h3>Key facts</h3>
+      <ul>
+        <li><time>Founded</time><a>1983</a></li>
+        <li><time>Grades</time><a>1 to 11</a></li>
+        <li><time>Students</time><a>About 1,200</a></li>
+        <li><time>Languages of instruction</time><a>Uzbek, Russian, English</a></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title reveal">Our values</h2>
+    <div class="cards">
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-book-open-reader"></i></div><h3>Knowledge</h3><p>Strong basics in every subject, and the habit of learning something new every day.</p></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-heart"></i></div><h3>Kindness</h3><p>Respect for teachers, parents, classmates and our traditions.</p></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-medal"></i></div><h3>Team spirit</h3><p>In class and on the field, we win together and support each other.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Staff -->
+<section class="section" id="staff">
+  <div class="container">
+    <h2 class="section-title reveal">Our staff</h2>
+    <p class="section-sub reveal">The school leadership team. For any questions, contact our school counselor.</p>
+    <div class="staff-grid" data-staff></div>
+  </div>
+</section>
+
+<!-- Student achievements -->
+<section class="section alt" id="achievements">
+  <div class="container">
+    <h2 class="section-title reveal">Student achievements</h2>
+    <p class="section-sub reveal">We are proud of our students who earned national and international certificates.</p>
+    <div class="stats" style="grid-template-columns:repeat(2,1fr);max-width:640px;margin:0 auto 40px">
+      <div class="stat reveal"><div><span>Certificates earned</span><strong data-cert-count data-count="0">0</strong></div><i class="fa-solid fa-award"></i></div>
+      <div class="stat reveal"><div><span>International</span><strong data-cert-intl data-count="0">0</strong></div><i class="fa-solid fa-globe"></i></div>
+    </div>
+    <div class="filters" id="cert-filters"></div>
+    <div class="certs-grid" id="certs-grid"></div>
+  </div>
+</section>
+
+<!-- Counselor -->
+<section class="section">
+  <div class="container">
+    <div class="cta reveal" style="background:var(--teal)">
+      <div>
+        <h3><i class="fa-solid fa-comments"></i>&nbsp; Need to talk? Our counselor is here to help</h3>
+        <p>Students and parents can talk to the school counselor in confidence about studies, friendships, stress or family matters.</p>
+      </div>
+      <a href="tel:" class="btn" style="background:#fff;color:var(--teal)" id="counselor-call"><i class="fa-solid fa-phone"></i> <span data-site="phoneCounselor"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- History -->
+<section class="section alt" id="history">
+  <div class="container">
+    <h2 class="section-title reveal">Our history</h2>
+    <div class="steps">
+      <div class="step reveal"><h4>1983 · Founded</h4><p>The school opened its doors to its first students.</p></div>
+      <div class="step reveal"><h4>2023 · Renovation</h4><p>The school was renovated and a new football pitch was built.</p></div>
+      <div class="step reveal"><h4>2024 · New lab</h4><p>A modern lab opened, equipped with laptops, Wi-Fi and new learning equipment.</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/site.js"></script>
+<script src="js/uz.js"></script>
+<script>document.getElementById('counselor-call').href = 'tel:' + SITE.phoneCounselor.replace(/[^+\d]/g, '');</script>
+</body>
+</html>
