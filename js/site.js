@@ -10,7 +10,9 @@ const SITE = {
   email: "ubaydullayevvikromjon@gmail.com",
   address: "50A Tillopaz Street, Margilan, Uzbekistan",
   hours: "Mon–Sat · 8:00–17:00",
-  socials: { telegram: "#", instagram: "#", facebook: "#", youtube: "#" }
+  socials: { telegram: "#", instagram: "#", facebook: "#", youtube: "#" },
+  logo: "images/logo.png",                // school emblem in the header
+  favicon: "images/favicon.png"           // small icon in the browser tab
 };
 
 /* =========================================================
@@ -127,6 +129,10 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = location.pathname.split("/").pop() || "index.html";
 
 function renderHeader() {
+  if (SITE.favicon && !$("link[rel=icon]")) {
+    document.head.insertAdjacentHTML("beforeend",
+      `<link rel="icon" type="image/png" href="${SITE.favicon}"><link rel="apple-touch-icon" href="${SITE.favicon}">`);
+  }
   const el = $("#site-header");
   if (!el) return;
   const isCurrent = item => item.href === page
@@ -147,7 +153,9 @@ function renderHeader() {
   </div></div>
   <header><div class="container">
     <a href="index.html" class="logo">
-      <div class="logo-mark"><i class="fa-solid fa-school"></i></div>
+      ${SITE.logo
+        ? `<img class="logo-img" src="${SITE.logo}" alt="${SITE.fullName}">`
+        : `<div class="logo-mark"><i class="fa-solid fa-school"></i></div>`}
       <div class="logo-text"><b>${SITE.name.toUpperCase()}</b><span>${SITE.subtitle}</span></div>
     </a>
     <nav id="nav"><ul>${nav}</ul></nav>

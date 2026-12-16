@@ -30,6 +30,8 @@ header{background:var(--navy);position:sticky;top:0;z-index:50;box-shadow:0 2px 
 header .container{display:flex;align-items:center;justify-content:space-between;height:90px}
 .logo{display:flex;align-items:center;gap:12px;color:#fff}
 .logo-mark{width:46px;height:46px;border-radius:8px;background:var(--teal);display:grid;place-items:center;font-size:22px}
+.logo-img{height:70px;width:auto;background:#fff;border-radius:10px;padding:3px 6px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+@media(max-width:560px){.logo-img{height:56px}.logo-text b{font-size:14px}.logo-text span{font-size:9px}}
 .logo-text{line-height:1.15}
 .logo-text b{display:block;font-size:17px;letter-spacing:1px}
 .logo-text span{font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:.7}
